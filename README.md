@@ -20,10 +20,6 @@ The LDR and resistor form a voltage divider. In darkness the LDR resistance incr
 
 This gap between thresholds is called hysteresis. To calibrate, set a breakpoint at update_light and record readings in light and darkness. Choose two thresholds between those readings with DARK_LEVEL lower than LIGHT_LEVEL. The numbers above are examples.
 
-## Interview explanation
-
-“I used an ADC to measure light through a voltage divider. I used separate on and off thresholds so a small change in light would not make the LED flicker.”
-
 ## Setup
 
 Create a C project for NUCLEO-F401RE in STM32CubeIDE with STM32CubeMX and the STM32F4 HAL. Enable ADC1 IN0 on PA0 and set PA5 to GPIO_Output. Generate the project with the ADC driver enabled.
